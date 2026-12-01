@@ -1,14 +1,98 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="d3242225-3cb6-45ef-a703-82982b467b06" name="Changes" comment="" />
+    <list default="true" id="d3242225-3cb6-45ef-a703-82982b467b06" name="Changes" comment="attempt 5">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ProjectWork.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="README" />
+        <option value="Python Script" />
+        <option value="Jupyter Notebook" />
+      </list>
+    </option>
+  </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "env-risks"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/env-risks/GIS_Flood",
+    "accountId": "e9143047-042f-4c1c-82ea-4ba7b6da5738"
+  }
+}]]></component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.1224275371983659" />
+      <entry key="MS500" value="1.6570158135746855" />
+      <entry key="S2" value="1.9003139007509042" />
+      <entry key="S5" value="1.9588652555405721" />
+      <entry key="S10" value="1.9792166540355471" />
+      <entry key="S30" value="1.9930236620498718" />
+      <entry key="S60" value="1.9965329538667194" />
+      <entry key="M2" value="2.0098577869804233" />
+      <entry key="M5" value="2.44052131327243" />
+      <entry key="M10" value="3.484585249957746" />
+      <entry key="M15" value="4.225319165132529" />
+      <entry key="M30" value="5.335621224923517" />
+      <entry key="H1" value="6.083868411788228" />
+      <entry key="H2" value="6.518771845006261" />
+      <entry key="H4" value="6.7532985088008255" />
+      <entry key="D1" value="6.958011174845955" />
+      <entry key="W1" value="6.993979890092859" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.13812937884224505" />
+      <entry key="MS500" value="1.0029822969905808" />
+      <entry key="S2" value="1.6646052343151185" />
+      <entry key="S5" value="1.8567373231875972" />
+      <entry key="S10" value="1.9267474276643601" />
+      <entry key="S30" value="1.9752119874952443" />
+      <entry key="S60" value="1.987586247791586" />
+      <entry key="M2" value="2.0053719417243268" />
+      <entry key="M5" value="2.4386872527760994" />
+      <entry key="M10" value="3.4836201767427433" />
+      <entry key="M15" value="4.224652655751469" />
+      <entry key="M30" value="5.3352704383844785" />
+      <entry key="H1" value="6.083687060445665" />
+      <entry key="H2" value="6.518679430181109" />
+      <entry key="H4" value="6.75325183140856" />
+      <entry key="D1" value="6.9580033268137385" />
+      <entry key="W1" value="6.99397876722559" />
+    </decayedShown>
   </component>
   <component name="ProjectColorInfo"><![CDATA[{
   "associatedIndex": 4,
@@ -22,9 +106,14 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python..gitignore.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "git-widget-placeholder": "master",
+    "ignore.virus.scanning.warn.message": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.selected.package.jshint": "",
     "nodejs_package_manager_path": "npm",
     "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
   }
@@ -43,11 +132,27 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1796118150565</updated>
-      <workItem from="1796118151587" duration="1000" />
+      <workItem from="1796118151587" duration="1158000" />
     </task>
+    <task id="LOCAL-00001" summary="attempt 5">
+      <option name="closed" value="true" />
+      <created>1796118399698</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1796118399698</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="attempt 5" />
+    <option name="LAST_COMMIT_MESSAGE" value="attempt 5" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/GIS_Flood$_gitignore.coverage" NAME=".gitignore Coverage Results" MODIFIED="1796118536221" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
   </component>
 </project>
